@@ -1,0 +1,19 @@
+# Large generated / raw data files (download raw dataset from README link & regenerate locally)
+zippto_night_owl.db
+orders.csv
+customers.csv
+experiment_assignment.csv
+powerbi_data/
+
+# Python cache & virtual envs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.edge_pdf_profile/
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
